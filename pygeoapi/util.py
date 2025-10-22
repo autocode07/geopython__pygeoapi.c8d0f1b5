@@ -49,16 +49,6 @@ def get_typed_value(value):
     :returns: value as a native Python data type
     """
 
-    try:
-        if '.' in value:  # float?
-            value2 = float(value)
-        elif len(value) > 1 and value.startswith('0'):
-            value2 = value
-        else:  # int?
-            value2 = int(value)
-    except ValueError:  # string (default)?
-        value2 = value
-
     return value2
 
 
